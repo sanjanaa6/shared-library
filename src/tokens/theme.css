@@ -1,0 +1,112 @@
+/* Tailwind CSS v4 theme mapping for @shared/ui semantic tokens.
+ * Tailwind-native consumers can import this file alongside their own Tailwind import:
+ *   @import "tailwindcss";
+ *   @import "@shared/ui/tokens.css";
+ *   @import "@shared/ui/theme.css";
+ *   @source "../node_modules/@shared/ui/dist";
+ */
+
+@theme inline {
+  --color-background: var(--ui-bg);
+  --color-foreground: var(--ui-fg);
+
+  --color-card: var(--ui-card);
+  --color-card-foreground: var(--ui-card-fg);
+
+  --color-primary: var(--ui-primary);
+  --color-primary-hover: var(--ui-primary-hover);
+  --color-primary-foreground: var(--ui-primary-fg);
+
+  --color-secondary: var(--ui-secondary);
+  --color-secondary-hover: var(--ui-secondary-hover);
+  --color-secondary-foreground: var(--ui-secondary-fg);
+
+  --color-muted: var(--ui-muted);
+  --color-muted-foreground: var(--ui-muted-fg);
+
+  --color-accent: var(--ui-accent);
+  --color-accent-foreground: var(--ui-accent-fg);
+
+  --color-danger: var(--ui-danger);
+  --color-danger-hover: var(--ui-danger-hover);
+  --color-danger-foreground: var(--ui-danger-fg);
+  --color-danger-subtle: var(--ui-danger-subtle);
+  --color-danger-subtle-foreground: var(--ui-danger-subtle-fg);
+  --color-danger-border: var(--ui-danger-border);
+
+  --color-success: var(--ui-success);
+  --color-success-foreground: var(--ui-success-fg);
+  --color-success-subtle: var(--ui-success-subtle);
+  --color-success-subtle-foreground: var(--ui-success-subtle-fg);
+  --color-success-border: var(--ui-success-border);
+
+  --color-warning: var(--ui-warning);
+  --color-warning-foreground: var(--ui-warning-fg);
+  --color-warning-subtle: var(--ui-warning-subtle);
+  --color-warning-subtle-foreground: var(--ui-warning-subtle-fg);
+  --color-warning-border: var(--ui-warning-border);
+
+  --color-info: var(--ui-info);
+  --color-info-foreground: var(--ui-info-fg);
+  --color-info-subtle: var(--ui-info-subtle);
+  --color-info-subtle-foreground: var(--ui-info-subtle-fg);
+  --color-info-border: var(--ui-info-border);
+
+  --color-border: var(--ui-border);
+  --color-input: var(--ui-input);
+  --color-ring: var(--ui-ring);
+
+  --radius-sm: var(--ui-radius-sm);
+  --radius-md: var(--ui-radius-md);
+  --radius-lg: var(--ui-radius-lg);
+  --radius-full: var(--ui-radius-full);
+
+  --shadow-xs: var(--ui-shadow-xs);
+  --shadow-sm: var(--ui-shadow-sm);
+  --shadow-md: var(--ui-shadow-md);
+
+  --animate-ui-fade-in: ui-fade-in 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-ui-pop-in: ui-pop-in 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-ui-slide-in-right: ui-slide-in-right 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-ui-shrink-x: ui-shrink-x linear forwards;
+}
+
+@keyframes ui-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ui-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ui-slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(18px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes ui-shrink-x {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}

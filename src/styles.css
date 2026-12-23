@@ -1,0 +1,12 @@
+/* Standalone stylesheet entry for @shared/ui (dist/styles.css).
+ * Intentionally excludes Tailwind Preflight so consuming apps' resets are not overridden.
+ */
+@layer theme, base, components, utilities;
+
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+@import './tokens/tokens.css';
+@import './tokens/theme.css';
+
+@source './components';
+@source './utils';

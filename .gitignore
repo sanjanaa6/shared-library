@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+storybook-static/
+*.tsbuildinfo
+
+# Logs & caches
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tgz
+
+# Local env
+.env
+.env.local
