@@ -1,6 +1,6 @@
 {
   "name": "@shared/ui",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "description": "Reusable React 18/19 + TypeScript UI component library powered by Tailwind CSS, CVA, and semantic design tokens.",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -23,7 +23,8 @@
   "files": [
     "dist",
     "README.md",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "LICENSE"
   ],
   "scripts": {
     "dev": "tsup --watch",

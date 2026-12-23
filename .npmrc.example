@@ -1,0 +1,4 @@
+# Example configuration for publishing/installing from GitHub Packages:
+# Copy to .npmrc (do not commit personal access tokens).
+@your-org:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}

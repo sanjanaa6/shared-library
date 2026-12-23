@@ -68,7 +68,7 @@ function ShowcaseInner() {
                 @shared/ui Studio
               </h1>
               <Badge variant="success" size="sm">
-                v0.2.0
+                v1.0.0
               </Badge>
             </div>
             <p className="text-xs text-muted-foreground">
@@ -100,11 +100,11 @@ function ShowcaseInner() {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         <StatCard
           label="Components"
-          value="21"
+          value="29"
           trend="+8 new"
           trendDirection="up"
-          caption="Core + Creative suite"
-          sparkline={[6, 8, 10, 12, 13, 17, 21]}
+          caption="Core + Overlays + Creative"
+          sparkline={[6, 10, 13, 17, 21, 25, 29]}
         />
         <StatCard
           label="ESM Bundle"
